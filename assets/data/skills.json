@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Languages and Frontend",
+    "items": [
+      "Python",
+      "JavaScript",
+      "ReactJS",
+      "HTML / CSS",
+      "Java",
+      "C / C++",
+      "TypeScript",
+      "Bootstrap",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "category": "Data, ML and AI",
+    "items": [
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "Power BI",
+      "Tableau",
+      "Excel"
+    ]
+  },
+  {
+    "category": "Backend and APIs",
+    "items": [
+      "Flask",
+      "FastAPI",
+      "Node.js",
+      "REST APIs",
+      "SQLAlchemy",
+      "Redux"
+    ]
+  },
+  {
+    "category": "Databases and Cloud",
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Docker",
+      "AWS"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+[
+         {
+        "title": "Introduction to Machine Learning",
+        "category": "MACHINE LEARNING",
+        "issuer": "Intel Digital Readiness & Chandigarh University • Apr 2026",
+        "description":"Completed the AI for Future Workforce Program (Jan–Apr 2026), building hands-on understanding of core machine learning workflows and practical model implementation.",
+        "image": "assets/img/hero-bg.jpg", 
+        "skills": ["Machine Learning", "AI Foundations", "Python", "Data Science"],
+        "verificationUrl": "https://coursera.org/verify/professional-cert/OMD6X2FQOYPT"
+    }
+    
+]
